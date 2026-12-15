@@ -101,6 +101,25 @@
       <div class="project-list">
         <details class="project-row" open>
           <summary>
+            <span class="mono p-num">00</span>
+            <span class="p-title">quorumlog</span>
+            <span class="p-sub muted">Raft-Replicated KV Store &amp; Visualizer</span>
+            <span class="p-stack mono">Go &middot; Raft &middot; React &middot; Prometheus</span>
+          </summary>
+          <div class="project-detail">
+            <p>Single-group Raft consensus engine written in Go with leader election, fast conflict backtracking, atomic persistence, snapshots, and ReadIndex linearizable reads. Verified across 1000/1000 randomized chaos trials (3,280 committed writes, 3,989 faults, 10% RPC drop) and benchmarked live at 100.2 writes/sec, p99 11.35ms commit latency, and 426ms leader-kill recovery. Includes an interactive SVG mesh visualizer and Docker Compose Prometheus/Grafana stack.</p>
+            <div class="detail-footer">
+              <div class="tag-row mono">
+                <span>Go</span><span>Raft</span><span>Docker</span><span>Prometheus</span><span>Grafana</span><span>React 19</span><span>TypeScript</span>
+              </div>
+              <div class="link-row mono">
+                <a href="https://github.com/challacharitho-wq/quorumlog" target="_blank" rel="noopener">Source &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </details>
+        <details class="project-row" open>
+          <summary>
             <span class="mono p-num">01</span>
             <span class="p-title">parent-communication-backend</span>
             <span class="p-sub muted">Modular School Communication API &amp; Agent</span>
