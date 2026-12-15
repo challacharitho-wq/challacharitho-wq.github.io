@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-particles="on">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Challa Charith — Backend, Cloud &amp; Systems</title>
+  <meta name="description" content="Challa Charith, B.Tech CSE student at SRM University AP (2024-28). Backend APIs, cloud infrastructure, RHEL 9 / RHCSA track, and open-source contributor to Chorus OpenSearch." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="topbar">
+    <a href="#top" class="brand">Challa Charith</a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#oss">Open Source</a>
+      <a href="#stack">Stack</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="controls">
+      <button id="toggle-particles" class="ctrl-btn" type="button" title="Toggle background particles">
+        <span class="mono" id="particles-label">FX ON</span>
+      </button>
+      <button id="toggle-theme" class="ctrl-btn" type="button" title="Toggle dark/light theme">
+        <span class="mono" id="theme-label">LIGHT</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="shell">
+    <!-- Hero -->
+    <section class="hero reveal">
+      <p class="eyebrow mono">SRM UNIVERSITY AP &middot; B.TECH CSE 2024–28 &middot; DISTRIBUTED &amp; CLOUD COMPUTING</p>
+      <h1 class="hero-title">
+        Backend systems, cloud infrastructure,<br />
+        and focused software tools.
+      </h1>
+      <p class="hero-copy">
+        I build APIs, Electron desktop utilities, and LLM-backed workflows with clear trade-offs and simple deployment. Currently administering RHEL 9 servers on the RHCSA track and open to backend, cloud, and DevOps internships.
+      </p>
+      <div class="hero-actions">
+        <a class="btn-primary" href="https://github.com/challacharitho-wq" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn-ghost" href="https://www.linkedin.com/in/challa-charith" target="_blank" rel="noopener">LinkedIn</a>
+        <button class="btn-ghost" id="copy-email-hero" type="button">Challacharith.o@gmail.com</button>
+      </div>
+    </section>
+
+    <!-- Open Source -->
+    <section id="oss" class="section reveal">
+      <div class="section-head">
+        <span class="mono section-index">01</span>
+        <h2>Open Source Contributions</h2>
+      </div>
+
+      <div class="oss-list">
+        <article class="oss-row">
+          <div class="oss-meta mono">
+            <span>PR #190</span>
+            <a href="https://github.com/o19s/chorus-opensearch-edition/pull/190" target="_blank" rel="noopener">Merged &rarr;</a>
+          </div>
+          <div class="oss-body">
+            <h3>Chorus OpenSearch <span class="muted">o19s/chorus-opensearch-edition</span></h3>
+            <p>
+              Resolved cross-session cart state desynchronization by replacing direct DOM mutation with an event-driven <code>cart_updated</code> custom event bus. Upgraded the Docker environment to Node 20 and added an automated Playwright E2E integration test suite in GitHub Actions CI.
+            </p>
+            <div class="tag-row mono">
+              <span>Docker</span><span>Node 20</span><span>Playwright</span><span>GitHub Actions</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="oss-row">
+          <div class="oss-meta mono">
+            <span>PR #188</span>
+            <a href="https://github.com/o19s/chorus-opensearch-edition/pull/188" target="_blank" rel="noopener">Merged &rarr;</a>
+          </div>
+          <div class="oss-body">
+            <h3>Chorus OpenSearch <span class="muted">o19s/chorus-opensearch-edition</span></h3>
+            <p>
+              Enforced storage persistence for <code>client_id</code> and <code>session_id</code> across <code>localStorage</code> and <code>sessionStorage</code> to preserve user sessions through page reloads. Corrected schema field mappings for search queries and brand facet filters (<code>Brand.keyword</code> to <code>brand.keyword</code>).
+            </p>
+            <div class="tag-row mono">
+              <span>OpenSearch</span><span>Schema Mapping</span><span>Session Storage</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work" class="section reveal">
+      <div class="section-head">
+        <span class="mono section-index">02</span>
+        <h2>Selected Projects</h2>
+      </div>
+
+      <div class="project-list">
+        <details class="project-row" open>
+          <summary>
+            <span class="mono p-num">01</span>
+            <span class="p-title">parent-communication-backend</span>
+            <span class="p-sub muted">Modular School Communication API &amp; Agent</span>
+            <span class="p-stack mono">Express &middot; TS &middot; Prisma &middot; Postgres</span>
+          </summary>
+          <div class="project-detail">
+            <p>Feature-module REST API and LangGraph/Groq agent answering parent queries from school attendance, marks, and PTM records. Validates all environment variables at boot with Zod, secures sessions with Better Auth and Google OAuth, and ships OpenAPI/Swagger specs with Biome CI checks.</p>
+            <div class="detail-footer">
+              <div class="tag-row mono">
+                <span>Express</span><span>TypeScript</span><span>Prisma v7</span><span>PostgreSQL</span><span>Better Auth</span><span>LangGraph</span><span>Groq</span><span>Zod</span>
+              </div>
+              <div class="link-row mono">
+                <a href="https://github.com/challacharitho-wq/parent-communication-backend" target="_blank" rel="noopener">Source &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="project-row">
+          <summary>
+            <span class="mono p-num">02</span>
+            <span class="p-title">Notchpeel</span>
+            <span class="p-sub muted">Windows Always-on-Top Teleprompter</span>
+            <span class="p-stack mono">Electron &middot; React &middot; TS &middot; Vite</span>
+          </summary>
+          <div class="project-detail">
+            <p>Frameless desktop teleprompter anchored directly under the webcam so presenters maintain eye contact above fullscreen apps. Parses PDF and DOCX scripts offline using <code>pdfjs-dist</code>, <code>mammoth</code>, and <code>jszip</code>, with inline cue detection and GitHub Actions installer releases on <code>v*</code> tags.</p>
+            <div class="detail-footer">
+              <div class="tag-row mono">
+                <span>Electron 33</span><span>React 18</span><span>TypeScript</span><span>Vite</span><span>pdfjs-dist</span><span>mammoth</span><span>GitHub Actions</span>
+              </div>
+              <div class="link-row mono">
+                <a href="https://github.com/challacharitho-wq/Notchpeel/releases/tag/v1.0.0" target="_blank" rel="noopener">Release v1.0.0 &rarr;</a>
+                <a href="https://github.com/challacharitho-wq/Notchpeel" target="_blank" rel="noopener">Source &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="project-row">
+          <summary>
+            <span class="mono p-num">03</span>
+            <span class="p-title">parent-communication-frontend</span>
+            <span class="p-sub muted">School Portal Web Client</span>
+            <span class="p-stack mono">React 19 &middot; TanStack &middot; Express 5</span>
+          </summary>
+          <div class="project-detail">
+            <p>Companion web client for parents and teachers built with TanStack Router, TanStack Query, and React Hook Form + Zod resolvers. Bundles its thin Express 5 host via <code>esbuild</code> into <code>dist/server.cjs</code> for single-unit deployment alongside the Vite frontend.</p>
+            <div class="detail-footer">
+              <div class="tag-row mono">
+                <span>React 19</span><span>TypeScript</span><span>Vite</span><span>TanStack Router</span><span>TanStack Query</span><span>Express 5</span><span>Tailwind CSS</span>
+              </div>
+              <div class="link-row mono">
+                <a href="https://parent-communication-frontend.vercel.app" target="_blank" rel="noopener">Live Demo &rarr;</a>
+                <a href="https://github.com/challacharitho-wq/parent-communication-frontend" target="_blank" rel="noopener">Source &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="project-row">
+          <summary>
+            <span class="mono p-num">04</span>
+            <span class="p-title">App-generator</span>
+            <span class="p-sub muted">Config-Driven CRM &amp; Tracker</span>
+            <span class="p-stack mono">Next.js 14 &middot; Prisma &middot; Postgres</span>
+          </summary>
+          <div class="project-detail">
+            <p>Config-driven internal tracker that replaces per-workflow tables with three Prisma models (<code>User</code>, <code>EntityRecord</code>, <code>AppConfigState</code>). Supports bulk CSV ingestion via <code>papaparse</code> and database-backed NextAuth v5 beta sessions with <code>bcryptjs</code> hashing.</p>
+            <div class="detail-footer">
+              <div class="tag-row mono">
+                <span>Next.js 14</span><span>TypeScript</span><span>Prisma 6</span><span>PostgreSQL</span><span>NextAuth v5</span><span>papaparse</span>
+              </div>
+              <div class="link-row mono">
+                <a href="https://app-generator-inky.vercel.app" target="_blank" rel="noopener">Live Demo &rarr;</a>
+                <a href="https://github.com/challacharitho-wq/App-generator" target="_blank" rel="noopener">Source &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="project-row">
+          <summary>
+            <span class="mono p-num">05</span>
+            <span class="p-title">AeroChoice</span>
+            <span class="p-sub muted">Natural-Language Travel Comparator</span>
+            <span class="p-stack mono">Next.js 16 &middot; React 19 &middot; TS</span>
+          </summary>
+          <div class="project-detail">
+            <p>Parses free-text trip preferences locally via <code>src/lib/ai/parseIntent.ts</code> with zero required external API keys, matching constraints against structured destination records across co-located <code>/api/destinations</code> and <code>/api/recommend</code> App Router routes.</p>
+            <div class="detail-footer">
+              <div class="tag-row mono">
+                <span>Next.js 16</span><span>React 19</span><span>TypeScript</span><span>Tailwind CSS v4</span><span>ESLint 9</span>
+              </div>
+              <div class="link-row mono">
+                <a href="https://aero-choice.vercel.app" target="_blank" rel="noopener">Live Demo &rarr;</a>
+                <a href="https://github.com/challacharitho-wq/AeroChoice" target="_blank" rel="noopener">Source &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="project-row">
+          <summary>
+            <span class="mono p-num">06</span>
+            <span class="p-title">Reverbrate</span>
+            <span class="p-sub muted">Full-Stack Audio Streaming App</span>
+            <span class="p-stack mono">Express 5 &middot; MongoDB &middot; Cloudinary</span>
+          </summary>
+          <div class="project-detail">
+            <p>Separates ephemeral API containers from persistent audio files by streaming uploads straight to Cloudinary through <code>multer-storage-cloudinary</code>. Uses MongoDB/Mongoose with JWT bearer auth and Zustand + Howler.js in React 19 for persistent playback queues.</p>
+            <div class="detail-footer">
+              <div class="tag-row mono">
+                <span>Express 5</span><span>MongoDB</span><span>Mongoose 9</span><span>Cloudinary</span><span>JWT</span><span>React 19</span><span>Zustand</span><span>Howler.js</span>
+              </div>
+              <div class="link-row mono">
+                <a href="https://reverbrate-omega.vercel.app" target="_blank" rel="noopener">Live Demo &rarr;</a>
+                <a href="https://github.com/challacharitho-wq/Reverbrate" target="_blank" rel="noopener">Source &rarr;</a>
+              </div>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Stack -->
+    <section id="stack" class="section reveal">
+      <div class="section-head">
+        <span class="mono section-index">03</span>
+        <h2>Stack &amp; Systems</h2>
+      </div>
+
+      <div class="stack-grid">
+        <div class="stack-col">
+          <h3 class="mono">Languages</h3>
+          <p>TypeScript, JavaScript, Python, C, C++, Java, Kotlin, SQL, HTML5, CSS3, Verilog (RV32I decoder)</p>
+        </div>
+        <div class="stack-col">
+          <h3 class="mono">Backend &amp; Data</h3>
+          <p>Node.js, Express, Flask, Prisma, PostgreSQL, MongoDB, SQLite, OpenSearch, Better Auth, JWT, Zod</p>
+        </div>
+        <div class="stack-col">
+          <h3 class="mono">Cloud &amp; Linux</h3>
+          <p>RHEL 9 (RHCSA track: storage, SELinux, networking, services), Docker, GitHub Actions, Playwright, Vercel, Cloudinary</p>
+        </div>
+        <div class="stack-col">
+          <h3 class="mono">Frontend &amp; AI</h3>
+          <p>React 19, Next.js, Vite, Electron, TanStack Router/Query, Tailwind CSS, LangGraph, Groq API, Google GenAI SDK</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <footer id="contact" class="footer reveal">
+      <div class="footer-top">
+        <div>
+          <span class="mono section-index">04</span>
+          <h2>Get in touch</h2>
+          <p class="muted">Open to backend, cloud, and DevOps internships, open-source work, and technical conversations.</p>
+        </div>
+        <button class="btn-primary" id="copy-email-footer" type="button">Copy Email</button>
+      </div>
+      <div class="footer-bottom mono">
+        <div class="footer-links">
+          <a href="mailto:Challacharith.o@gmail.com">Challacharith.o@gmail.com</a>
+          <a href="https://github.com/challacharitho-wq" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/challa-charith" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <div class="footer-meta">
+          <span id="ist-clock">IST --:--:--</span>
+          <span>&copy; 2026 Challa Charith</span>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div id="toast" class="toast mono" role="status" aria-live="polite">Copied email to clipboard</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
